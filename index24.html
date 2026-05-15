@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Olá, Mundo!</h1>
+    <script> 
+        let resposta = prompt ("Quantas categorias você quer cadastrar ?")
+        let quantidade = Number (resposta);
+
+        for(let i=1; i<=quantidade; i++){
+            let nome = prompt ("Digite o nome da Categoria Desejada" + i + ".");
+            if (nome == "" || nome == null) {
+                console.log ("Erro: O nome da categoria nâo pode estar vazio.");
+            } else {
+                console.log ("Categoria " + nome + " Cadastada com Sucesso ");
+            }
+        }
+        alert ("OK, precione F12 para visualizar o Relatório Completo");
+    </script>
+</body>
+</html>
